@@ -6,6 +6,7 @@
 #   sudo bash f.sh restore TOP          put the saved region back (undo "copy")
 # Offsets are MiB (1 MiB = 2048 sectors). "filesystem offset" = distance from the filesystem start.
 set -u
+echo "f.sh is withdrawn: do not use (its verification step has a known flaw)."; exit 1
 DEV=${DEV:-/dev/nvme0n1}
 U=${U:-1048576}        # bytes per unit; only changed for testing
 TEST=${TEST:-0}
